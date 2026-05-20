@@ -1,0 +1,23 @@
+#include <stdio.h>
+
+int main() {
+    char senha[100];
+    int tamanho = 0;
+
+    printf("Digite a senha para verificar: ");
+    scanf("%99s", senha);
+
+    // Contando os caracteres até encontrar o '\0' (fim da string)
+    while (senha[tamanho] != '\0') {
+        tamanho++;
+    }
+
+    // Validando se atingiu o mínimo de 8 caracteres exigido pelo enunciado
+    if (tamanho >= 8) {
+        printf("Acesso permitido. Senha valida (%d caracteres).\n", tamanho);
+    } else {
+        printf("Erro: A senha precisa ter pelo menos 8 caracteres! (A sua tem %d)\n", tamanho);
+    }
+
+    return 0;
+}

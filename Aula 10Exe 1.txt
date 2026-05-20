@@ -1,0 +1,28 @@
+#include <stdio.h>
+
+int main() {
+    // Declarando strings para o nome e a disciplina (suportam até 49 letras + '\0')
+    char nome[50];
+    char disciplina[50];
+    float nota1, nota2, nota3, media;
+
+    // Lendo o nome do aluno
+    printf("Digite o nome do aluno: ");
+    scanf("%49s", nome);
+
+    // Lendo o nome da disciplina
+    printf("Digite o nome da disciplina: ");
+    scanf("%49s", disciplina);
+
+    // Lendo as 3 notas
+    printf("Digite as 3 notas: ");
+    scanf("%f %f %f", &nota1, &nota2, &nota3);
+
+    // Calculando a média boba
+    media = (nota1 + nota2 + nota3) / 3.0;
+
+    // Mostrando o resultado idêntico ao modelo do slide
+    printf("%s, obteve %.1f pontos na media da disciplina %s.\n", nome, media, disciplina);
+
+    return 0;
+}
